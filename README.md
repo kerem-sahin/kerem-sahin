@@ -72,11 +72,12 @@ I'm a university student. I build iOS apps and web projects alongside school.
     </td>
   </tr>
   <tr>
-    <td width="76" valign="top"><a href="https://kerem-sahin.github.io/katman/"><img src="assets/katman.png" width="60" alt="Katman app icon"></a></td>
+    <td width="76" valign="top"><a href="https://apps.apple.com/tr/app/katman-bug%C3%BCn-ne-giysem/id6835842857"><img src="assets/katman.png" width="60" alt="Katman app icon"></a></td>
     <td valign="top">
-      <b><a href="https://kerem-sahin.github.io/katman/">Katman</a></b> · <i>coming soon to the App Store</i><br>
+      <b><a href="https://apps.apple.com/tr/app/katman-bug%C3%BCn-ne-giysem/id6835842857">Katman</a></b> · <i>on the App Store</i><br>
       One clear outfit decision every morning, not a forecast. It reads the hours you're outside and learns from one-tap feedback on how the day felt.<br>
       <sub>SwiftUI · WidgetKit · Swift Charts · Open-Meteo · 124 tests</sub><br>
+      <a href="https://apps.apple.com/tr/app/katman-bug%C3%BCn-ne-giysem/id6835842857"><img src="https://img.shields.io/badge/App_Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="Download Katman on the App Store"></a><br>
       <details><summary><sub>Screenshots</sub></summary><br>
         <img src="assets/shots/katman-1.jpg" width="24%" alt="Katman: one decision every morning">
         <img src="assets/shots/katman-3.jpg" width="24%" alt="Katman: learns how quickly you get cold">
@@ -129,9 +130,8 @@ Merhaba, ben Kerem. Üniversite öğrencisiyim, okulun yanında iOS uygulamalar�
 
 Portfolyom: **[kerem-sahin.github.io](https://kerem-sahin.github.io)**
 
-- **App Store'da:** here. (aynı mekândaki insanlarla tanışma), notecook (iPad için el yazısı defteri), plainday (düz Türkçe cümleyle plan yapma) ve SweetSpot: Saklı Yerler (saklı yerlerin haritası)
+- **App Store'da:** here. (aynı mekândaki insanlarla tanışma), notecook (iPad için el yazısı defteri), plainday (düz Türkçe cümleyle plan yapma), SweetSpot: Saklı Yerler (saklı yerlerin haritası) ve Katman (her sabah tek ve net bir giyim kararı veren sabah asistanı)
 - **Web'de:** [85 Milyonda 1](https://85milyondabir.com.tr) (Türkiye'nin gerçek istatistiklerine dayanan hayat simülasyonu)
-- **Yakında App Store'da:** [Katman](https://kerem-sahin.github.io/katman/) (her sabah tek ve net bir giyim kararı veren sabah asistanı)
 - **Geliştiriliyor:** Fiziyoo (fizyoterapistler için klinik ve postür analizi uygulaması)
 - **Açık kaynak:** PlainParse, "Cuma fizyoloji ödevi 18:00" gibi Türkçe cümleleri göreve çeviren Swift paketi
 
