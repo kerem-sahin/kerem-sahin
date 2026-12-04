@@ -96,6 +96,24 @@ I'm a university student. I build iOS apps and web projects alongside school.
   </tr>
 </table>
 
+**Web + iOS**
+
+<table>
+  <tr>
+    <td width="76" valign="top"><a href="https://kerem-sahin.github.io/kor-nokta/"><img src="assets/kornokta.png" width="60" alt="kör nokta icon"></a></td>
+    <td valign="top">
+      <b><a href="https://kerem-sahin.github.io/kor-nokta/">kör nokta</a></b> · <i>on the web, coming to the App Store</i><br>
+      A detective logic puzzle in Turkish. Place the hidden police, follow their lines of sight, and find the one suspect nobody saw next to the victim. Every case has exactly one solution and needs no guessing, checked by its own solver. A new daily case with a streak.<br>
+      <sub>JavaScript · SVG · SwiftUI · StoreKit 2 · case generator + solver</sub><br>
+      <a href="https://kerem-sahin.github.io/kor-nokta/"><img src="https://img.shields.io/badge/Solve_a_case-kör_nokta-FF6C2F?style=for-the-badge" height="28" alt="Play kör nokta"></a><br>
+      <details><summary><sub>Screenshots</sub></summary><br>
+        <img src="assets/shots/kornokta-1.jpg" width="32%" alt="kör nokta: home page with the daily case">
+        <img src="assets/shots/kornokta-2.jpg" width="32%" alt="kör nokta: two police placed on a 7×7 case">
+      </details>
+    </td>
+  </tr>
+</table>
+
 **Web**
 
 <table>
@@ -109,19 +127,6 @@ I'm a university student. I build iOS apps and web projects alongside school.
       <details><summary><sub>Share cards</sub></summary><br>
         <img src="assets/shots/85milyonda1-1.jpg" width="32%" alt="85 Milyonda 1 share card: a 93-year life">
         <img src="assets/shots/85milyonda1-2.jpg" width="32%" alt="85 Milyonda 1 share card: a 66-year life">
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <td width="76" valign="top"><a href="https://kerem-sahin.github.io/kor-nokta/"><img src="assets/kornokta.png" width="60" alt="kör nokta icon"></a></td>
-    <td valign="top">
-      <b><a href="https://kerem-sahin.github.io/kor-nokta/">kör nokta</a></b> · <i>live on the web, iOS app in App Store review</i><br>
-      A detective logic puzzle in Turkish. Place the hidden police, follow their lines of sight, and find the one suspect nobody saw next to the victim. Every case has exactly one solution and needs no guessing, checked by its own solver. A new daily case with a streak.<br>
-      <sub>JavaScript · SVG · SwiftUI · StoreKit 2 · case generator + solver</sub><br>
-      <a href="https://kerem-sahin.github.io/kor-nokta/"><img src="https://img.shields.io/badge/Solve_a_case-kör_nokta-FF6C2F?style=for-the-badge" height="28" alt="Play kör nokta"></a><br>
-      <details><summary><sub>Screenshots</sub></summary><br>
-        <img src="assets/shots/kornokta-1.jpg" width="32%" alt="kör nokta: home page with the daily case">
-        <img src="assets/shots/kornokta-2.jpg" width="32%" alt="kör nokta: two police placed on a 7×7 case">
       </details>
     </td>
   </tr>
@@ -144,7 +149,8 @@ Merhaba, ben Kerem. Üniversite öğrencisiyim, okulun yanında iOS uygulamalar�
 Portfolyom: **[kerem-sahin.github.io](https://kerem-sahin.github.io)**
 
 - **App Store'da:** here. (aynı mekândaki insanlarla tanışma), notecook (iPad için el yazısı defteri), plainday (düz Türkçe cümleyle plan yapma), SweetSpot: Saklı Yerler (saklı yerlerin haritası) ve Katman (her sabah tek ve net bir giyim kararı veren sabah asistanı)
-- **Web'de:** [85 Milyonda 1](https://85milyondabir.com.tr) (Türkiye'nin gerçek istatistiklerine dayanan hayat simülasyonu) ve [kör nokta](https://kerem-sahin.github.io/kor-nokta/) (gizli polisleri yerleştirip katili bulduğun dedektif bulmacası; her gün yeni vaka; iOS sürümü App Store incelemesinde)
+- **Web'de ve iOS'ta:** [kör nokta](https://kerem-sahin.github.io/kor-nokta/) (gizli polisleri yerleştirip katili bulduğun dedektif bulmacası; her gün yeni vaka; iOS sürümü App Store incelemesinde)
+- **Web'de:** [85 Milyonda 1](https://85milyondabir.com.tr) (Türkiye'nin gerçek istatistiklerine dayanan hayat simülasyonu)
 - **Geliştiriliyor:** Fiziyoo (fizyoterapistler için klinik ve postür analizi uygulaması)
 - **Açık kaynak:** PlainParse, "Cuma fizyoloji ödevi 18:00" gibi Türkçe cümleleri göreve çeviren Swift paketi
 
